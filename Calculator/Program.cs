@@ -7,7 +7,7 @@ DataTable();
 while (running)
 {
     Console.WriteLine("Input ");
-    arithmetic = Console.ReadLine();
+    arithmetic = Console.ReadLine() ?? "";
     if (arithmetic == "exit")
     {
         break;
